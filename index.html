@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishan Bhujel — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Our stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================
+       NAVIGATION BAR
+  ============================== -->
+  <nav id="navbar">
+    <a href="#hero" class="logo">Ishan<span>.</span></a>
+
+    <!-- Desktop menu links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger button (mobile only) -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+
+  <!-- =============================
+       HERO SECTION
+  ============================== -->
+  <section id="hero">
+
+    <!-- Left side: text content -->
+    <div class="hero-text">
+
+      <!-- Green "available" badge -->
+      <div class="available-badge">
+        <span class="green-dot"></span>
+        Available for work
+      </div>
+
+      <!-- Main heading -->
+      <h1 class="hero-name">
+        Hi, I'm<br>
+        <span class="name-gradient">Ishan Bhujel</span>
+      </h1>
+
+      <!-- Typing animation line -->
+      <p class="hero-role">
+        <span id="typingText"></span><span class="blink-cursor">|</span>
+      </p>
+
+      <!-- Short description -->
+      <p class="hero-desc">
+        I build modern web apps with clean code and beautiful design.
+        Passionate about turning complex problems into simple, elegant solutions. An IT Enthusiast.
+      </p>
+
+      <!-- Call to action buttons -->
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-main">View Projects <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-outline">Let's Talk <i class="fas fa-paper-plane"></i></a>
+      </div>
+
+      <!-- Stats row -->
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">2+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right side: photo -->
+    <div class="hero-photo">
+      <div class="photo-ring"></div>
+
+      <img 
+        src="images/white.png" 
+        alt="Ishan Bhujel - Developer"
+        class="profile-photo"
+        id="profilePhoto"
+      />
+
+      <!-- Floating badges around the photo -->
+      <div class="badge badge-top">
+        <i class="fas fa-check-circle"></i> React Expert
+      </div>
+      <div class="badge badge-bottom">
+        <i class="fas fa-star"></i> Web Developer
+      </div>
+    </div>
+
+  </section>
+
+<!-- this is about section -->
+  <section id="about" class="section">
+    <div class="container">
+
+      <!-- Info card on the left -->
+      <div class="about-card reveal">
+        <p class="about-quote">
+          "Code is my language,  <span class="cyan">Innovation</span> is my mindset."
+        </p> 
+
+        <div class="info-row">
+          <span class="info-key">Name</span>
+          <span class="info-val">Ishan Bhujel</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Role</span>
+          <span class="info-val">Full-Stack Developer</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Location</span>
+          <span class="info-val">Kathmandu, Nepal</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Email</span>
+          <span class="info-val cyan">ishanbhujel1123@gmail.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Status</span>
+          <span class="info-val green">Available ✓</span>
+        </div>
+
+        <a href="Ishan_Bhujel_CV.pdf" class="btn-main" style="margin-top: 1.5rem; display: inline-flex;">
+          Download CV <i class="fas fa-download"></i>
+        </a>
+      </div>
+
+      <!-- Text on the right -->
+      <div class="about-text reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">
+          Crafting <span class="cyan">digital experiences</span> that matter
+        </h2>
+
+        <p>
+          I'm a full-stack developer with <strong>2+ years of experience</strong>
+          building modern web applications. I specialize in Html & Css, React, javascript, and
+          cloud technologies, with a deep passion for clean architecture and
+          exceptional user experience.
+        </p>
+
+        <p>
+          When I'm not coding, you'll find me contributing to open-source
+          projects, exploring new frameworks, or sharing knowledge through
+          technical writing.
+        </p>
+
+        <p>
+          I’ve built <strong>academic and personal projects</strong>, 
+          learning development skills while improving coding and problem solving daily continuously.
+        </p>
+
+        <!-- Skill tags -->
+        <div class="tag-list">
+          <span class="tag">Problem Solver</span>
+          <span class="tag">Team Player</span>
+          <span class="tag">Web Developer</span>
+          <span class="tag">Networking</span>
+          <span class="tag">IT Enthusiast</span>
+          <span class="tag">Version Control</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================
+       SKILLS SECTION
+  ============================== -->
+  <section id="skills" class="section dark-bg">
+    <div class="container column">
+
+      <span class="section-label">Expertise</span>
+      <h2 class="section-title reveal">
+        Skills & <span class="violet">Technologies</span>
+      </h2>
+      <p class="section-sub reveal">
+        Tools and technologies I use to build great products.
+      </p>
+
+      <!-- Skills grid: 3 columns -->
+      <div class="skills-grid">
+
+        <!-- Frontend skills card -->
+        <div class="skill-card reveal">
+          <h3 class="skill-cat">
+            <i class="fas fa-code cyan"></i> Frontend
+          </h3>
+
+          <!-- Each skill bar -->
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Html / Css</span>
+              <span class="cyan">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="95"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>React</span>
+              <span class="cyan">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>CSS / Tailwind</span>
+              <span class="cyan">92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="92"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Javascript</span>
+              <span class="cyan">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+
+          <div class="tag-list" style="margin-top: 1rem;">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Tailwind</span>
+          </div>
+        </div>
+
+        <!-- Backend skills card -->
+        <div class="skill-card reveal">
+          <h3 class="skill-cat">
+            <i class="fas fa-server cyan"></i> Backend
+          </h3>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Node.js</span>
+              <span class="cyan">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Python</span>
+              <span class="cyan">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>SQL Database</span>
+              <span class="cyan">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>MongoDB</span>
+              <span class="cyan">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="tag-list" style="margin-top: 1rem;">
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">REST API</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- DevOps skills card -->
+        <div class="skill-card reveal">
+          <h3 class="skill-cat">
+            <i class="fas fa-cloud cyan"></i> DevOps & Cloud
+          </h3>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>DevOps Basics</span>
+              <span class="cyan">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Cloud Computing Fundamentals</span>
+              <span class="cyan">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>Git & Version Control</span>
+              <span class="cyan">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-top">
+              <span>CI/CD Awareness</span>
+              <span class="cyan">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="tag-list" style="margin-top: 1rem;">
+            <span class="tag">CI/CD Awareness</span>
+            <span class="tag">DevOps Basics</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Nginx</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- this is project section -->
+  <section id="projects" class="section">
+    <div class="container column">
+
+      <span class="section-label">Portfolio</span>
+      <h2 class="section-title reveal">
+        My <span class="cyan">Projects</span>
+      </h2>
+      <p class="section-sub reveal">
+        Real-world projects built with modern technologies.
+      </p>
+
+      <!-- Filter buttons -->
+      <div class="filter-row reveal">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('web', this)">Expenses Tracker</button>
+        <button class="filter-btn" onclick="filterProjects('api', this)">Hotel Booking Website</button>
+        <button class="filter-btn" onclick="filterProjects('tool', this)"></button>
+      </div>
+
+      <!-- Projects grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-category="web">
+          <div class="project-image" style="background-image: url('images/hotel.png');">
+            <!-- <span class="project-emoji">⚡</span> -->
+            <!-- Hover overlay with links -->
+            <div class="project-overlay">
+              <a href="https://react-hotel-website-one.vercel.app" target="_blank" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">Web App</p>
+            <h3 class="project-title">Hotel Booking Website</h3>
+            <p class="project-desc">
+              Allows visitors to book the best accomodation according to their need.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Html</span>
+              <span class="tag">Css</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" data-category="api">
+          <div class="project-image" style="background-image: url('images/expenses_tracker.png');">
+            <!-- <span class="project-emoji">🔮</span> -->
+            <div class="project-overlay">
+              <a href="https://daily-expenses-trackerr.netlify.app" target="_blank" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">WEB APP</p>
+            <h3 class="project-title">Expenses Tracker</h3>
+            <p class="project-desc">
+              Track your overall expenses with the best comparision of your income and expenses.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React JS</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Local Storage</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal" data-category="web">
+          <div class="project-image" style="background-image: url('images/etg.png');">
+            <!-- <span class="project-emoji">🛒</span> -->
+            <div class="project-overlay">
+              <a href="https://elite-tech-gear.ishanbhujel.com.np" target="_blank" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">Web App</p>
+            <h3 class="project-title">Elite Tech Gear — E-Commerce Platform</h3>
+            <p class="project-desc">
+              E-commerce platform with different payment methods and SSL integration.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Hosting</span>
+              <span class="tag">Payment Gateway</span>
+              <span class="tag">SSL Setup</span>
+              <span class="tag">WordPress</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <!-- <div class="project-card reveal" data-category="tool">
+          <div class="project-image" style="background: linear-gradient(135deg, #1a0a00, #4a1c00);">
+            <span class="project-emoji">🔧</span>
+            <div class="project-overlay">
+              <a href="#" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">Dev Tool</p>
+            <h3 class="project-title">DevKit CLI — Developer Toolbelt</h3>
+            <p class="project-desc">
+              Open-source CLI that automates project scaffolding, git workflows, and deployment pipelines.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Node.js</span>
+              <span class="tag">Shell</span>
+              <span class="tag">GitHub API</span>
+              <span class="tag">npm</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="project-card reveal" data-category="web">
+          <div class="project-image" style="background: linear-gradient(135deg, #1a0520, #1a1a4f);">
+            <span class="project-emoji">🎙️</span>
+            <div class="project-overlay">
+              <a href="#" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">Web App</p>
+            <h3 class="project-title">Podify — Podcast Platform</h3>
+            <p class="project-desc">
+              Audio streaming platform with episode management, subscription tiers, and live analytics.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">AWS S3</span>
+              <span class="tag">Stripe</span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="project-card reveal" data-category="tool">
+          <div class="project-image" style="background: linear-gradient(135deg, #001a2c, #003d5c);">
+            <span class="project-emoji">📊</span>
+            <div class="project-overlay">
+              <a href="#" class="proj-link-btn demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="proj-link-btn code">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-category">Dev Tool</p>
+            <h3 class="project-title">LogLens — Log Analysis Tool</h3>
+            <p class="project-desc">
+              Real-time log aggregation with pattern detection, alerting, and dashboards for DevOps.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Elasticsearch</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">React</span>
+            </div>
+          </div>
+        </div>
+
+      </div> -->
+    </div>
+  </section>
+
+
+<!-- My education -->
+  <section id="education" class="section dark-bg">
+    <div class="container column">
+
+      <span class="section-label">Academic Background</span>
+      <h2 class="section-title reveal">
+        Education & <span class="violet">Certifications</span>
+      </h2>
+      <p class="section-sub reveal">
+        Formal education and certifications that shaped my expertise.
+      </p>
+
+    
+      <div class="timeline">
+
+        <!-- Item 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot cyan-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date cyan">2021</p>
+            <h3 class="timeline-title">SEE (Secondary Education Examination)</h3>
+            <p class="timeline-place violet">Maharshi School, Samakhushi</p>
+            <p class="timeline-desc">
+              Completed with strong academic foundation and consistent performance. GPA 3.10 / 4.0.
+            </p>
+            <span class="edu-badge">
+              <i class="fas fa-graduation-cap"></i> Secondary Level Degree
+            </span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot cyan-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date cyan">2021-2023</p>
+            <h3 class="timeline-title">+2 in Computer Sciences (Science Stream)</h3>
+            <p class="timeline-place violet" style="color: var(--violet);">Lainchaur, Kathmandu (Np)</p>
+            <p class="timeline-desc">
+              Successfully passed NEB examination with a good grade. GPA 3.42 / 4.0.
+            </p>
+            <span class="edu-badge">
+              <i class="fas fa-graduation-cap"></i> +2 Degree
+            </span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot green-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date green">2024 - Present</p>
+            <h3 class="timeline-title">Bachelors in Information Technology (BIT)</h3>
+            <p class="timeline-place violet">Mitrapark, Chabahil</p>
+            <p class="timeline-desc">
+              Currently pursuing a Bachelor's degree in Information Technology (BIT), focusing on 
+              software development and modern web technologies.
+            </p>
+            <span class="edu-badge">
+              <i class="fas fa-graduation-cap"></i> Bachelor's Degree
+            </span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot amber-dot"></div>
+          <div class="timeline-card">
+            <p class="timeline-date amber">2025</p>
+            <h3 class="timeline-title">Introduction to Networks Certificate</h3>
+            <p class="timeline-place amber">Cisco Networking Academy (CCNA)</p>
+            <p class="timeline-desc">
+              Earned certification by completing the 
+              Introduction to Networks course, gaining foundational knowledge of networking concepts, protocols, and basic network configuration.
+            </p>
+            <span class="edu-badge">
+              <i class="fas fa-certificate"></i> Certified
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- My Experiences -->
+  <section id="experience" class="section">
+    <div class="container column">
+
+      <span class="section-label">Work History</span>
+      <h2 class="section-title reveal">
+        Professional <span class="cyan">Experience</span>
+      </h2>
+      <p class="section-sub reveal">
+        Completed and participated in some real-world projects.
+      </p>
+
+      <div class="experience-list">
+
+        <!-- Job 1 -->
+        <div class="exp-card reveal">
+          <div class="exp-logo">🚀</div>
+          <div class="exp-info">
+            <h3 class="exp-role">Participated in Dev Rumble</h3>
+            <p class="exp-company cyan">Texas College</p>
+            <p class="exp-period"> 2025 </p>
+            <p class="exp-desc">Participated in Dev Rumble and developed the webapp which is used 
+             
+              
+            </p>
+            <div class="tag-list">
+              <span class="tag">React JS</span>
+              <span class="tag">Software Project</span>
+              <span class="tag">Vite Development</span>
+              <span class="tag">Responsive UI Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="exp-card reveal">
+          <div class="exp-logo">💡</div>
+          <div class="exp-info">
+            <h3 class="exp-role">Built WebApp (Expenses Tracker)</h3>
+            <p class="exp-company cyan">Team Collaboration</p>
+            <p class="exp-period">Jun 2025 - Aug 2025 </p>
+            <p class="exp-desc">
+              Built a expenses tracking system which is used for comparing income vs expenses and later deployed for public use.
+              Made with react components making group of 3 persons.
+
+
+            </p>
+            <div class="tag-list">
+              <span class="tag">Software Project</span>
+              <span class="tag">Real World Project</span>
+              <span class="tag">Responsive UI Design</span>
+              <span class="tag">React JS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <!-- <div class="exp-card reveal">
+          <div class="exp-logo">🌐</div>
+          <div class="exp-info">
+            <h3 class="exp-role">Frontend Engineer</h3>
+            <p class="exp-company cyan">Shopify</p>
+            <p class="exp-period">Jun 2019 – Feb 2021 · Ottawa, Canada</p>
+            <p class="exp-desc">
+              Developed Polaris design system components, built merchant-facing
+              analytics features, and optimized storefront performance achieving
+              40% faster page load scores.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">Ruby on Rails</span>
+              <span class="tag">GraphQL</span>
+              <span class="tag">Polaris</span>
+            </div>
+          </div>
+        </div>
+
+      </div> -->
+    </div>
+  </section>
+
+
+ 
+  <!-- Contact Info -->
+  <section id="contact" class="section dark-bg">
+    <div class="container column">
+
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title reveal">
+        Let's <span class="cyan">Work Together</span>
+      </h2>
+      <p class="section-sub reveal">
+        Have a project in mind? Send me a message and I'll reply within 24 hours.
+      </p>
+
+      <div class="contact-wrapper">
+
+        <!-- Contact info left -->
+        <div class="contact-info reveal">
+          <h3>Contact Info</h3>
+          <p style="color: var(--dim); margin-bottom: 1.5rem;">
+            Reach out through any channel below or use the form.
+          </p>
+
+          <!-- Each info row -->
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:ishanbhujel1123@gmail.com">ishanbhujel1123@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a href="tel:9823555295">+977 - 9823555295</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <p class="contact-label">Location</p>
+              <span>Gongabu, Kathmandu</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" style="color: var(--green);">
+              <i class="fas fa-circle"></i>
+            </div>
+            <div>
+              <p class="contact-label">Status</p>
+              <span class="green">Available for freelance</span>
+            </div>
+          </div>
+
+          <!-- Social icons -->
+          <div class="social-row">
+            <a href="https://github.com/Beet-Err" target="_blank" class="social-icon" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ishanbhujel" target="_blank" class="social-icon" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.facebook.com/isan.bhujel" target="_blank" class="social-icon" title="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+            </a>
+            <a href="https://www.instagram.com/_ishanbhujel_" target="_blank" class="social-icon" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form right -->
+        <div class="contact-form reveal">
+
+          <!-- Two inputs in one row -->
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="John" />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Doe" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="example@gmail.com" />
+          </div>
+
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Project Inquiry" />
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project..."></textarea>
+          </div>
+
+          <button class="btn-send" id="sendBtn" onclick="sendMessage()">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- 
+this is the foooter section -->
+  <footer>
+    <p class="footer-logo">Ishan<span>.</span></p>
+    <p class="footer-copy">
+      Built with ❤️ using HTML, CSS & JavaScript.
+    </p>
+    <p class="footer-copy">© 2026 Ishan Bhujel. All rights reserved.</p>
+  </footer>
+
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" onclick="scrollToTop()">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+  <!-- Our JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
